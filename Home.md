@@ -1,15 +1,18 @@
 Welcome to the svn-connector-for-storediq wiki!
 
 # Short Name
+Enhance IBM StoredIQ capabilities with new data sources using Connector API SDK
 
 # Short Description
-
+Demonstrates the methodology to build a custom connector for a new data source using Connector API SDK with IBM StoredIQ.
 
 # Offering Type
+IBM StoredIQ, Python
+
+# Introduction
 
 
-# Introduction 
- 
+
 # Author
 
 By [Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari), [Balaji Kadambi](https://www.linkedin.com/in/balaji-kadambi-1519223/)
