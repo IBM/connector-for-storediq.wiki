@@ -41,7 +41,7 @@ This code pattern helps you to understand the methodology and the steps of build
 
 # Flow
 
-![](https://github.com/IBM/blockchain-application-using-fabric-java-sdk/blob/master/images/architecture.png)
+![]()
 
 ## Included components
 
