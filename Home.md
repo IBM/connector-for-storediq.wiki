@@ -41,7 +41,13 @@ This code pattern helps you to understand the methodology and the steps of build
 
 # Flow
 
-![]()
+![architecture](https://github.com/IBM/svn-connector-for-storediq/blob/master/images/architecture.png)
+  
+  1. Develop the connector for data source using Connector SDK.
+  2. Integrate and Register the connector with StoredIQ Data Server and Gateway Server.
+  3. Add volume for the new connector using Administrator Dashboard of StoredIQ, harvest it and create infoset.
+  4. Content of the data source can be seen at Data Workbench dashboard.
+
 
 ## Included components
 
