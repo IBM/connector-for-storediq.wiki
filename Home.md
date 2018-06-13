@@ -14,7 +14,7 @@ IBM StoredIQ enables organizations to gain visibility and control over unstructu
 
 # Author
 
-By [Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari), [Balaji Kadambi](https://www.linkedin.com/in/balaji-kadambi-1519223/)
+By [Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari), [Balaji Kadambi](https://www.linkedin.com/in/balaji-kadambi-1519223/), [Manjula Hosurmath](https://www.linkedin.com/in/manjula-g-hosurmath-0b47031/)
 
 # Code
 
